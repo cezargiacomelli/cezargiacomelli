@@ -1,0 +1,25 @@
+# Coletando os dados do Cliente
+
+# Nome: Idade: Cidade:
+
+nome = input("Digite seu nome: ")
+idade = int(input ("Digite sua idade: "))
+cidade = input("Digite sua cidade: ")
+
+#Exibindo o cadastro formatado
+
+print(f"Nome: {nome}")
+print(f"Idade: {idade}")
+print(f"Cidade: {cidade}")
+
+clientes = []
+
+while true
+nome = input(n\"Nome do cliente: ")
+idade = int(input("Idade do cliente: "))
+cidade = input("Cidade do Cliente: ")
+
+#Guarda os dados em um dicionário e adiciona à lista
+
+cliente = {"nome": nome, "idade": idade, "cidade": cidade} clientes.append (cliente)
+
